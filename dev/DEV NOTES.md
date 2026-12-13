@@ -108,15 +108,30 @@ COMPRESS.EXE c:\TIMMY-~1\BUILD\RELEASE\BIN\*.* c:\timmy\ /s
 ```
 If want to distribute on floppies, distributed the compressed files on folders (named e.g DISK1, DISK2) with size <= 1.44MB (Disk 1 needs 400KB for the installation .EXE)
 
+## Create floppies images
+
+To do next step, we need to create a floppy disk images, copy the data distributed on DISK1, DISK2, etc.. and set disk label with a number (TIMMY#1, TIMMY#2, ..)
+For that, we use 86box with a 1.34MB emulated, create new image and executed:
+
+```dos
+FORMAT A:
+LABEL TIMMY#1
+```
+Later, copy the DISKn data to each disk
+
 ## Create installation with II204
 ```dos
 IICFG.EXE
 ```
 
-## Copy installation to build dir
+Load each floppy image when requested
+
+## Copy installation to first floppy (or installation dir)
 ```dos
 move INSTALL.EXE c:\timmy
+copy R.EXE c:\timmy 
 ```
+Copy R.EXE if you use a final menu and want to reader explorer the manual.txt
 
 # Save/Load game
 * Autosave. Not need for dedicated menu
