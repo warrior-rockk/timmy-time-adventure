@@ -46,6 +46,27 @@ durante el salto, realiza el ataque con el pu¤o
 Prueba el Konami code en el menu principal del t¡tulo: 
 (arriba arriba abajo abajo izquierda derecha izquierda derecha saltar acci¢n)
 
+CR‚DITOS
+--------
+
+GR FICOS: Warrior
+
+C¢DIGO: Warrior
+
+M£SICA Y SONIDO: Warrior, Xabi (xabisan), MintoDog
+
+DISE¥O NIVELES: Warrior
+
+BETATESTERS: Alfred (Lolocop), Marc (onepopcorn), Pedro (RandomShaper)
+
+TRADUCCIONES: Alfred (Lolocop), Morgoth, Alain (Laertes), Jordi (jbinary),
+Pedro Catalao, Thomas Perl (thp)
+
+PORTADA: Jandro Gonzalez
+
+AGRADECIMIENTOS: Jordi (jbinary), Msdos Club: Xavi (Kalzakath), 
+Antonio (Logar n)
+
 ------------------------------------------------------------------------------
 
 ###########
@@ -91,6 +112,27 @@ VERY DIFFICULT?
 
 Try Konami code on main title menu: 
 (up up down down left right left right jump action)
+
+CREDITS
+--------
+
+GRAPHICS: Warrior
+
+PROGRAMMING: Warrior
+
+MUSIC & SOUND: Warrior, Xabi (xabisan), MintoDog
+
+LEVEL DESIGN: Warrior
+
+BETA TESTERS: Alfred (Lolocop), Marc (onepopcorn), Pedro (RandomShaper)
+
+TRANSLATIONS: Alfred (Lolocop), Morgoth, Alain (Laertes), Jordi (jbinary),
+Pedro Catalao, Thomas Perl (thp)
+
+COVER: Jandro Gonzalez
+
+SPECIAL THANKS: Jordi (jbinary), Msdos Club: Xavi (Kalzakath), 
+Antonio (Logar n)
 
 ------------------------------------------------------------------------------
 
