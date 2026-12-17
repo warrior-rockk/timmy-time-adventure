@@ -3,6 +3,9 @@
  <editorsettings>
   <export target="../../res/maps/medieval.tmx" format="tmx"/>
  </editorsettings>
+ <properties>
+  <property name="time" type="int" value="380"/>
+ </properties>
  <tileset firstgid="1" name="medieval" tilewidth="16" tileheight="16" tilecount="200" columns="10">
   <image source="../gfx/maps/medieval/medieval-tiles.aseprite" width="160" height="320"/>
   <tile id="14">
