@@ -28,8 +28,8 @@ endif
 #project definition
 APP  				:= timmy.exe
 APP_TITLE			:= Timmy Time Adventure
-MAJOR_VERSION		:= 1
-MINOR_VERSION		:= 9
+MAJOR_VERSION		:= 2
+MINOR_VERSION		:= 0
 SRC_EXT				:= c
 #project folders
 SRC_DIR				:= ./src/
@@ -47,7 +47,7 @@ TMX_FILES 			= $(wildcard $(MAPS_SRC_DIR)/*.tmx)
 #compiler/linker flags
 CC					:= ${OS_GCC} -DMAJOR_VERSION=$(MAJOR_VERSION) -DMINOR_VERSION=$(MINOR_VERSION)
 DEBUG_CFLAGS  		:= -Wall -Wfloat-conversion -Wstrict-prototypes -g  -DDEBUGMODE -fgnu89-inline -I ${INCLUDES_DIR}
-RELEASE_CFLAGS 		:= -Wall -Wfloat-conversion -Wstrict-prototypes -O3 -fno-strict-aliasing -fgnu89-inline -I ${INCLUDES_DIR} #with use O3 with djgpp use -fno-strict-aliasing or seg.fault on real machine
+RELEASE_CFLAGS 		:= -Wall -Wfloat-conversion -Wstrict-prototypes -fno-strict-aliasing -fgnu89-inline -I ${INCLUDES_DIR} #with use O3 with djgpp use -fno-strict-aliasing or seg.fault on real machine (NOT USE O3 AT ALL!)
 WEB_RELEASE_CFLAGS  := -DWEB -Wall -fgnu89-inline -I ${INCLUDES_DIR}
 LDFLAGS 			:= -fgnu89-inline -L ${LIBS_DIR} -lalleg
 
