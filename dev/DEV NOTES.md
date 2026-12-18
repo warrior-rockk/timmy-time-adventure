@@ -163,3 +163,20 @@ windres resources.rc -O coff -o resources.res --preprocessor="cat"
 cp resources.res ../src/
 ```
 on gcc linking the .o,  add ./src/resources.res
+
+## generate linux app image (.suco)
+
+```sh
+sudo --login
+cd /
+cd home/warrior/suco/msdos/timmy
+rm *.* -rf
+cp /media/sf_D_DRIVE/Instalables/Proyectos/Programacion\ DOS/proyectos/timmy-time-adventure/build/release/bin/*.* .
+cd ..
+cd ..
+export ARCH=x86_64
+./sucomsdos.sh timmy TIMMY.EXE
+
+cd games
+cp timmy-x86_64.suco /media/sf_D_DRIVE/'Timmy_Time_Adventure.suco'
+```
